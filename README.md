@@ -63,6 +63,7 @@ cd ../..
 python data/prepare/vicon/convert_PDEBench_highVis.py
 python data/prepare/vicon/convert_PDEBench_lowVis.py
 python data/prepare/vicon/split_PDEBench.py
+rm data/raw_data/NavierStokes-2D-conditoned/NavierStokes2D_train_496019_0.38774_32.h5
 cp -i safe_svd/configs/mpp_avit_L_config.yaml multiple_physics_pretraining/config/mpp_avit_L_config.yaml
 ```
 
